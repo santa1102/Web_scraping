@@ -31,3 +31,4 @@ results = es.search(index='facebook', doc_type='post', body=query)['hits']['hits
 
 for hit in results:
   print(hit['_source']['message'])
+  
